@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+.venv/
+venv/
+env/
+.pytest_cache/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Конфиги с секретами
+.env
+*.local
+
+# 1С служебные файлы
+*.1cd.bak
+*.cf.bak
+*.cfu.bak
+1Cv8Log/
+1Cv8.lgd
+*.lock
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Логи
+*.log
+logs/
+
+# SQLite (если решишь использовать)
+*.sqlite3
+*.db
